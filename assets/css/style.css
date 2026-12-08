@@ -1,0 +1,330 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* Universal CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background:
+    linear-gradient(rgba(10, 40, 65, 0.45), rgba(10, 40, 65, 0.65)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=85');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    padding: 35px 0;
+}
+
+
+/* Main Container */
+
+.container {
+    max-width: 900px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+
+/* Main Heading */
+
+h2 {
+    font-size: 38px;
+    font-weight: 800;
+
+    text-align: center;
+
+    background: linear-gradient(90deg, #0077b6, #00b4d8, #06d6a0);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    margin-bottom: 12px;
+}
+
+h2::before {
+    content: "✈️ ";
+}
+
+h3 {
+    color: #0077b6;
+    font-size: 27px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+
+/* Form Labels */
+
+label {
+    color: #164e63;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+
+/* Input Fields */
+
+.form-control {
+    height: 48px;
+
+    border: 1.5px solid #dbeafe;
+
+    border-radius: 12px;
+
+    padding: 10px 15px;
+
+    font-size: 14px;
+
+    background: #f8fcff;
+
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #00a6d6;
+
+    background: #ffffff;
+
+    box-shadow: 0 0 0 4px rgba(0, 166, 214, 0.12);
+
+    outline: none;
+}
+
+
+/* Form Group */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+/* Buttons */
+
+.btn {
+    border-radius: 12px;
+
+    padding: 12px 20px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Add Trip Button */
+
+#submitBtn {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+
+    border: none;
+
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(0, 119, 182, 0.25);
+}
+
+#submitBtn:hover {
+    background: linear-gradient(135deg, #023e8a, #0096c7);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(0, 119, 182, 0.35);
+}
+
+
+/* Update Button */
+
+#updateBtn {
+    background: linear-gradient(135deg, #06a77d, #38b000);
+
+    border: none;
+
+    color: white;
+}
+
+#updateBtn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(6, 167, 125, 0.3);
+}
+
+
+/* Horizontal Line */
+
+hr {
+    border-top: 2px dashed #bde0fe;
+    margin: 35px 0;
+}
+
+
+/* Trip Cards */
+
+.list-group-item {
+    background: linear-gradient(135deg, #ffffff, #f0faff);
+
+    border: 1px solid #dbeafe !important;
+
+    border-radius: 18px !important;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 119, 182, 0.09);
+
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 30px rgba(0, 119, 182, 0.16);
+
+    border-color: #48cae4 !important;
+}
+
+
+/* Destination Name */
+
+.list-group-item h5 {
+    color: #0077b6;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.list-group-item h5::before {
+    content: "📍 ";
+}
+
+
+/* Trip Details */
+
+.list-group-item p {
+    color: #475569;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-bottom: 7px !important;
+}
+
+.list-group-item strong {
+    color: #164e63;
+}
+
+
+/* Trip Status Badge */
+
+.badge-info {
+    background: #caf0f8;
+
+    color: #0077b6;
+
+    padding: 7px 13px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+}
+
+
+/* Edit Button */
+
+.btn-outline-info {
+    border: 1.5px solid #00a6d6;
+
+    color: #0077b6;
+
+    border-radius: 9px;
+}
+
+.btn-outline-info:hover {
+    background: #0077b6;
+
+    color: white;
+
+    transform: scale(1.05);
+}
+
+
+/* Delete Button */
+
+.btn-outline-danger {
+    border: 1.5px solid #ff6b6b;
+
+    color: #e63946;
+
+    border-radius: 9px;
+}
+
+.btn-outline-danger:hover {
+    background: #e63946;
+
+    color: white;
+
+    transform: scale(1.05);
+}
+
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    .container {
+        padding: 20px;
+        width: 94%;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    .list-group-item {
+        padding: 15px;
+    }
+
+    .list-group-item h5 {
+        font-size: 19px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+}

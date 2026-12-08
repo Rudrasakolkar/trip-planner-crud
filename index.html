@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Travel Trip Planner</title>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4">Travel Trip Planner</h2>
+
+        <form id="tripForm">
+
+            <div class="form-group">
+                <label>Destination</label>
+                <input type="text" id="destinationControl"
+                    class="form-control" placeholder="Enter Destination">
+            </div>
+
+            <div class="form-group">
+                <label>Start Date</label>
+                <input type="date" id="startDateControl"
+                    class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>End Date</label>
+                <input type="date" id="endDateControl"
+                    class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Budget</label>
+                <input type="number" id="budgetControl"
+                    class="form-control" placeholder="Enter Budget">
+            </div>
+
+            <div class="form-group">
+                <label>Hotel</label>
+                <input type="text" id="hotelControl"
+                    class="form-control" placeholder="Enter Hotel Name">
+            </div>
+
+            <div class="form-group">
+                <label>Amount Spent</label>
+                <input type="number" id="spentControl"
+                    class="form-control" placeholder="Enter Amount Spent">
+            </div>
+
+            <div class="form-group">
+                <label>Trip Status</label>
+                <select id="statusControl" class="form-control">
+                    <option value="">Select Status</option>
+                    <option value="Upcoming">Upcoming</option>
+                    <option value="Ongoing">Ongoing</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+
+            <button type="submit" id="submitBtn" class="btn btn-primary btn-block">
+                Add Trip
+            </button>
+
+            <button type="button" id="updateBtn" class="btn btn-success btn-block d-none">
+                Update Trip
+            </button>
+
+        </form>
+
+        <hr>
+
+        <h3 class="text-center mb-4">My Trips</h3>
+        <ul class="list-group" id="tripList"></ul>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+
+</body>
+</html>
