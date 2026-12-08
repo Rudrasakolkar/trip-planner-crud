@@ -102,7 +102,67 @@ function createList(arr) {
 
 createList(tripArr);
 
+function onTripAdd(eve) {
 
+    eve.preventDefault();
+
+    let destination = destinationControl.value.trim();
+    let startDate = startDateControl.value;
+    let endDate = endDateControl.value;
+    let budget = budgetControl.value;
+    let hotel = hotelControl.value.trim();
+    let spent = spentControl.value;
+    let status = statusControl.value;
+
+
+    if (!destination || !startDate || !endDate ||
+        !budget || !hotel || spent === "" || !status) {
+
+        Swal.fire("Please fill all fields!");
+        return;
+    }
+
+
+    if (Number(budget) <= 0 || Number(spent) < 0) {
+
+        Swal.fire("Please enter valid budget and spent amount!");
+        return;
+    }
+
+
+    if (endDate < startDate) {
+
+        Swal.fire("End Date cannot be before Start Date!");
+        return;
+    }
+
+
+    let tripObj = {
+
+        destination,
+        startDate,
+        endDate,
+        budget: Number(budget),
+        hotel,
+        spent: Number(spent),
+        status,
+
+        tripId: crypto.randomUUID()
+
+    };
+
+
+    tripArr.unshift(tripObj);
+
+    saveToLocalStorage();
+
+    createList(tripArr);
+
+    tripForm.reset();
+
+    Swal.fire("Trip Added Successfully!");
+
+}
  
 
 function onEdit(ele) {
